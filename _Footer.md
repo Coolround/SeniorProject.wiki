@@ -1,0 +1,1 @@
+There are a few main parts of the project; data acquisition, data analysis, research poster, research presentation, and the research paper.
